@@ -12,7 +12,7 @@ except ModuleNotFoundError:
     sr = None
 
 # 🔹 Path to Excel file
-EXCEL_PATH = "dataaas/odisha_diseases_39_with_updated_treatments.xlsx"
+EXCEL_PATH = "odisha_diseases_39_with_updated_treatments.xlsx"
 @st.cache_data
 def load_disease_data(path):
     df = pd.read_excel(path)
@@ -133,3 +133,4 @@ if symptom_input:
             st.markdown(f"- 🦠 **{disease.title()}** – matched symptoms: {score} – Risk Level: {risk_levels[disease]}")
     else:
         st.info("No conditions match the selected symptoms.")
+
